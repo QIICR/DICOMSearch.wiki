@@ -1,10 +1,10 @@
 
 ### Instructions
 
-Download and Install MongoDB(OS X):
+1. Download and Install MongoDB(OS X):
 https://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/
 
-Download and Install ElasticSearch:
+2. Download and Install ElasticSearch:
 https://www.elastic.co/downloads/elasticsearch
 
 ### Hints
