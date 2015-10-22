@@ -8,8 +8,8 @@ https://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/
 https://www.elastic.co/downloads/elasticsearch
 
 3. Clone and follow instructions:
-a. https://github.com/mongodb-labs/mongo-connector
-b. https://github.com/mongodb-labs/mongo-connector/wiki/Usage%20with%20ElasticSearch
+  - https://github.com/mongodb-labs/mongo-connector
+  - https://github.com/mongodb-labs/mongo-connector/wiki/Usage%20with%20ElasticSearch
 
 ### Hints
 
