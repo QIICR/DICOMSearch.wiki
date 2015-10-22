@@ -1,0 +1,1 @@
+This page represents a guide for parsing and uploading the DICOM Standard (in XML file format) to a database (MySQL, CouchDB, MongoDB)
